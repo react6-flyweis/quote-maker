@@ -27,7 +27,7 @@ interface DataRoot {
 
 const typedData = dataJson as unknown as DataRoot
 
-type SortField = 'partCode' | 'description' | 'category' | 'totalQty' | 'unitCost' | 'lineTotal'
+type SortField = 'partCode' | 'description' | 'category' | 'totalQty' | 'unitCost' | 'lineTotal' | 'totalWeight' | 'totalLengthFeet'
 type SortDirection = 'asc' | 'desc'
 
 interface SubmittedItem {
@@ -36,6 +36,8 @@ interface SubmittedItem {
   qty: number
   unitCost: number
   lineTotal: number
+  weight: number
+  lengthFeet: number
 }
 
 interface SubmittedSnapshot {
@@ -180,6 +182,12 @@ function App() {
       } else if (sortField === 'lineTotal') {
         valA = (customUnitCosts[a._id] ?? 0) * a.totalQty
         valB = (customUnitCosts[b._id] ?? 0) * b.totalQty
+      } else if (sortField === 'totalWeight') {
+        valA = a.totalWeight
+        valB = b.totalWeight
+      } else if (sortField === 'totalLengthFeet') {
+        valA = a.totalLengthFeet
+        valB = b.totalLengthFeet
       }
 
       if (typeof valA === 'string' && typeof valB === 'string') {
@@ -246,6 +254,8 @@ function App() {
           qty: item.totalQty,
           unitCost,
           lineTotal: unitCost * item.totalQty,
+          weight: item.totalWeight,
+          lengthFeet: item.totalLengthFeet,
         }
       })
 
@@ -331,6 +341,8 @@ function App() {
                       <th>Part Code</th>
                       <th>Description</th>
                       <th>Qty</th>
+                      <th>Length</th>
+                      <th>Weight</th>
                       <th>Unit Cost</th>
                       <th>Total Cost</th>
                     </tr>
@@ -343,6 +355,8 @@ function App() {
                           {item.description || '—'}
                         </td>
                         <td>{item.qty.toLocaleString()}</td>
+                        <td>{item.lengthFeet.toLocaleString()} ft</td>
+                        <td>{item.weight.toLocaleString()} lbs</td>
                         <td>{formatCurrency(item.unitCost)}</td>
                         <td className="line-total-cell">{formatCurrency(item.lineTotal)}</td>
                       </tr>
@@ -545,6 +559,22 @@ function App() {
                         </span>
                       )}
                     </th>
+                    <th className="sortable numeric-cell" onClick={() => handleSort('totalLengthFeet')}>
+                      Length
+                      {sortField === 'totalLengthFeet' && (
+                        <span className="sort-indicator">
+                          {sortDirection === 'asc' ? '↑' : '↓'}
+                        </span>
+                      )}
+                    </th>
+                    <th className="sortable numeric-cell" onClick={() => handleSort('totalWeight')}>
+                      Weight
+                      {sortField === 'totalWeight' && (
+                        <span className="sort-indicator">
+                          {sortDirection === 'asc' ? '↑' : '↓'}
+                        </span>
+                      )}
+                    </th>
                     <th className="sortable numeric-cell" onClick={() => handleSort('unitCost')}>
                       Unit Cost
                       {sortField === 'unitCost' && (
@@ -580,6 +610,8 @@ function App() {
                           </span>
                         </td>
                         <td className="numeric-cell qty-cell">{item.totalQty.toLocaleString()}</td>
+                        <td className="numeric-cell">{item.totalLengthFeet.toLocaleString()} ft</td>
+                        <td className="numeric-cell">{item.totalWeight.toLocaleString()} lbs</td>
                         <td className="numeric-cell">
                           <div className="cost-input-wrapper">
                             <span className="cost-input-symbol">$</span>
