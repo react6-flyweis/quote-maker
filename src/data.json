@@ -1,0 +1,4368 @@
+{
+    "totalCost": 123887.16000000002,
+    "totalWeight": 79593.10000000002,
+    "totalPanelsArea": 9369.166666666668,
+    "itemCount": 245,
+    "items": [
+        {
+            "_id": "6a33e559e24f0ff44ec5492c",
+            "partCode": "BANDS4W",
+            "partColor": null,
+            "description": "PURLIN STRAPPI",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 14,
+            "totalLengthFeet": 4200,
+            "totalWeight": 1540,
+            "totalCost": 3689.48,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "BANDS4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5492d",
+            "partCode": "CL2102",
+            "partColor": "SO",
+            "description": "Lo-Sliding Cli",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 68,
+            "totalLengthFeet": 19.125,
+            "totalWeight": 27.2,
+            "totalCost": 125.11,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CL2102"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5492e",
+            "partCode": "CL7617",
+            "partColor": "RO",
+            "description": "Lo-Float Eave",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 20,
+            "totalLengthFeet": 160,
+            "totalWeight": 372.2,
+            "totalCost": 514.73,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CL7617"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5492f",
+            "partCode": "CL7710",
+            "partColor": "RO",
+            "description": "Lo-Rake Suppor",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 26,
+            "totalLengthFeet": 520,
+            "totalWeight": 806,
+            "totalCost": 1181.64,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CL7710"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54930",
+            "partCode": "CL7760",
+            "partColor": "RO",
+            "description": "24\" Back Up Pl",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 80,
+            "totalLengthFeet": 160,
+            "totalWeight": 254.4,
+            "totalCost": 731.18,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CL7760"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54931",
+            "partCode": "CL7760",
+            "partColor": "RO",
+            "description": "24\" Back Up Pl",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 80,
+            "totalLengthFeet": 160,
+            "totalWeight": 254.4,
+            "totalCost": 731.18,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CL7760"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54932",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "RF Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 12,
+            "totalLengthFeet": 59.25,
+            "totalWeight": 58.7,
+            "totalCost": 75.84,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB10A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54933",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "RF Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 12,
+            "totalLengthFeet": 69.75,
+            "totalWeight": 69,
+            "totalCost": 89.28,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB11A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54934",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "RF Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 12,
+            "totalLengthFeet": 73.25,
+            "totalWeight": 72.5,
+            "totalCost": 93.76,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB12A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54935",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "EW Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 66,
+            "totalLengthFeet": 185.625,
+            "totalWeight": 183.5,
+            "totalCost": 237.6,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB1A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54936",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "RF Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 20,
+            "totalWeight": 19.8,
+            "totalCost": 25.6,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB2A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54937",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "RF Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 20.125,
+            "totalWeight": 19.9,
+            "totalCost": 25.76,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB3A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54938",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "RF Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 20.625,
+            "totalWeight": 20.4,
+            "totalCost": 26.4,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB4A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54939",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "RF Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 12,
+            "totalLengthFeet": 42.5,
+            "totalWeight": 42.1,
+            "totalCost": 54.4,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB5A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5493a",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "RF Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 22,
+            "totalWeight": 21.8,
+            "totalCost": 28.16,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB6A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5493b",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "RF Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 22.25,
+            "totalWeight": 22,
+            "totalCost": 28.48,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB7A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5493c",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "RF Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 12,
+            "totalLengthFeet": 45.5,
+            "totalWeight": 45,
+            "totalCost": 58.24,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB8A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5493d",
+            "partCode": "2X2X14Ga",
+            "partColor": "RO",
+            "description": "RF Flg Brc",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 12,
+            "totalLengthFeet": 52.25,
+            "totalWeight": 51.7,
+            "totalCost": 66.88,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "FB9A"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5493e",
+            "partCode": "B4214",
+            "partColor": "RO",
+            "description": "L4x2x14g Angle",
+            "category": "ANGLES",
+            "costUnit": null,
+            "totalQty": 50,
+            "totalLengthFeet": 1000,
+            "totalWeight": 1420,
+            "totalCost": 1145.2,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "L4x2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5493f",
+            "partCode": "CL-103",
+            "partColor": null,
+            "description": "Grt-Jmb Plt",
+            "category": "CONNECTION_PLATES",
+            "costUnit": null,
+            "totalQty": 16,
+            "totalLengthFeet": 12.666666666666666,
+            "totalWeight": 34.7,
+            "totalCost": 54.86,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "b1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54940",
+            "partCode": "CL-100",
+            "partColor": null,
+            "description": "Hdr-Jmb Plt",
+            "category": "CONNECTION_PLATES",
+            "costUnit": null,
+            "totalQty": 16,
+            "totalLengthFeet": 8,
+            "totalWeight": 21.9,
+            "totalCost": 34.64,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "c1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54941",
+            "partCode": "CL-100",
+            "partColor": null,
+            "description": "Sill-Jmb Pl",
+            "category": "CONNECTION_PLATES",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 2,
+            "totalWeight": 5.5,
+            "totalCost": 8.66,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "c2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54942",
+            "partCode": "SP5",
+            "partColor": null,
+            "description": "Jmb-Eav Plt",
+            "category": "CONNECTION_PLATES",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 3.34375,
+            "totalWeight": 13.9,
+            "totalCost": 23.29,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "e1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54943",
+            "partCode": "SP5",
+            "partColor": null,
+            "description": "Jmb-Eav Plt",
+            "category": "CONNECTION_PLATES",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 3.34375,
+            "totalWeight": 13.9,
+            "totalCost": 23.29,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "e2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54944",
+            "partCode": "CL-104",
+            "partColor": null,
+            "description": "Jmb-Bas Plt",
+            "category": "CONNECTION_PLATES",
+            "costUnit": null,
+            "totalQty": 16,
+            "totalLengthFeet": 8,
+            "totalWeight": 23.8,
+            "totalCost": 37.67,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "f1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54945",
+            "partCode": "SP10",
+            "partColor": null,
+            "description": "Jmb-Grt Plt",
+            "category": "CONNECTION_PLATES",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 3.1666666666666665,
+            "totalWeight": 11.6,
+            "totalCost": 19.49,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "j1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54946",
+            "partCode": "CL-18",
+            "partColor": null,
+            "description": "Eav Plt",
+            "category": "CONNECTION_PLATES",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 2,
+            "totalWeight": 4.5,
+            "totalCost": 7.08,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "k1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54947",
+            "partCode": "MRS",
+            "partColor": null,
+            "description": "Metal Roof S",
+            "category": "ACCESSORIES_AND_SEALANT",
+            "costUnit": null,
+            "totalQty": 23,
+            "totalLengthFeet": 575,
+            "totalWeight": 19.6,
+            "totalCost": 690,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54948",
+            "partCode": "GFLEX115",
+            "partColor": null,
+            "description": "Grayflex Joi",
+            "category": "ACCESSORIES_AND_SEALANT",
+            "costUnit": null,
+            "totalQty": 33,
+            "totalLengthFeet": 429,
+            "totalWeight": 33,
+            "totalCost": 627.97,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54949",
+            "partCode": "CL504A",
+            "partColor": null,
+            "description": "7/8\" Tri Bea",
+            "category": "ACCESSORIES_AND_SEALANT",
+            "costUnit": null,
+            "totalQty": 9,
+            "totalLengthFeet": 1800,
+            "totalWeight": 180,
+            "totalCost": 406.38,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5494a",
+            "partCode": "CL426",
+            "partColor": null,
+            "description": "Metal Inside",
+            "category": "ACCESSORIES_AND_SEALANT",
+            "costUnit": null,
+            "totalQty": 83,
+            "totalLengthFeet": 20.75,
+            "totalWeight": 18.3,
+            "totalCost": 195.22,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5494b",
+            "partCode": "CL430",
+            "partColor": null,
+            "description": "Outside Clos",
+            "category": "ACCESSORIES_AND_SEALANT",
+            "costUnit": null,
+            "totalQty": 83,
+            "totalLengthFeet": 166,
+            "totalWeight": 67.2,
+            "totalCost": 241.81,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5494c",
+            "partCode": "CHW500",
+            "partColor": null,
+            "description": "Cbl Hardware C",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 8,
+            "totalLengthFeet": 0,
+            "totalWeight": 0.8,
+            "totalCost": 807.68,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "C"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5494d",
+            "partCode": "CHW375",
+            "partColor": null,
+            "description": "Cbl Hardware C",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 0,
+            "totalWeight": 0.4,
+            "totalCost": 234,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "C"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5494e",
+            "partCode": "CHW250",
+            "partColor": null,
+            "description": "Cbl Hardware C",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 12,
+            "totalLengthFeet": 0,
+            "totalWeight": 1.2,
+            "totalCost": 345,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "C"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5494f",
+            "partCode": "CB0250",
+            "partColor": null,
+            "description": "EW Cable",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 22.333333333333332,
+            "totalWeight": 2.7,
+            "totalCost": 16.97,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CB-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54950",
+            "partCode": "CB0250",
+            "partColor": null,
+            "description": "EW Cable",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 20.583333333333332,
+            "totalWeight": 2.5,
+            "totalCost": 15.64,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CB-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54951",
+            "partCode": "CB0250",
+            "partColor": null,
+            "description": "EW Cable",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 21.083333333333332,
+            "totalWeight": 2.5,
+            "totalCost": 16.02,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CB-3"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54952",
+            "partCode": "CB0250",
+            "partColor": null,
+            "description": "EW Cable",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 19.416666666666668,
+            "totalWeight": 2.3,
+            "totalCost": 14.76,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CB-4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54953",
+            "partCode": "CB0500",
+            "partColor": null,
+            "description": "Roof Cable",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 98,
+            "totalWeight": 50.8,
+            "totalCost": 293,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CB-5"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54954",
+            "partCode": "CB0500",
+            "partColor": null,
+            "description": "Roof Cable",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 112.33333333333333,
+            "totalWeight": 58.4,
+            "totalCost": 335.88,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CB-6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54955",
+            "partCode": "CB0375",
+            "partColor": null,
+            "description": "Roof Cable",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 112.33333333333333,
+            "totalWeight": 30.4,
+            "totalCost": 151.64,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CB-7"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54956",
+            "partCode": "CB0250",
+            "partColor": null,
+            "description": "Roof Cable",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 99.66666666666667,
+            "totalWeight": 12,
+            "totalCost": 75.76,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CB-8"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54957",
+            "partCode": "CB0250",
+            "partColor": null,
+            "description": "Roof Cable",
+            "category": "CABLE_BRACING",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 100,
+            "totalWeight": 12,
+            "totalCost": 76,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CB-9"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54958",
+            "partCode": "C82516",
+            "partColor": "EP",
+            "description": "Door Header",
+            "category": "DOOR_JAMBS_AND_HEADERS",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 16.583333333333332,
+            "totalWeight": 43.3,
+            "totalCost": 36.77,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "DH-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54959",
+            "partCode": "C82516",
+            "partColor": "EP",
+            "description": "Door Header",
+            "category": "DOOR_JAMBS_AND_HEADERS",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 19.75,
+            "totalWeight": 51.6,
+            "totalCost": 43.79,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "DH-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5495a",
+            "partCode": "C83516",
+            "partColor": "EP",
+            "description": "Door Jamb",
+            "category": "DOOR_JAMBS_AND_HEADERS",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 45.041666666666664,
+            "totalWeight": 134.3,
+            "totalCost": 111.85,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "DJ-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5495b",
+            "partCode": "C83516",
+            "partColor": "EP",
+            "description": "Door Jamb",
+            "category": "DOOR_JAMBS_AND_HEADERS",
+            "costUnit": null,
+            "totalQty": 8,
+            "totalLengthFeet": 90.08333333333333,
+            "totalWeight": 268.5,
+            "totalCost": 223.7,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "DJ-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5495c",
+            "partCode": "C83516",
+            "partColor": "EP",
+            "description": "Door Jamb",
+            "category": "DOOR_JAMBS_AND_HEADERS",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 28.291666666666668,
+            "totalWeight": 84.3,
+            "totalCost": 70.26,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "DJ-3"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5495d",
+            "partCode": "C83516",
+            "partColor": "EP",
+            "description": "Door Jamb",
+            "category": "DOOR_JAMBS_AND_HEADERS",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 22.458333333333332,
+            "totalWeight": 66.9,
+            "totalCost": 55.77,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "DJ-4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5495e",
+            "partCode": "C82516",
+            "partColor": "EP",
+            "description": "Door Sill",
+            "category": "DOOR_JAMBS_AND_HEADERS",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 16.583333333333332,
+            "totalWeight": 43.3,
+            "totalCost": 36.77,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "DS-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5495f",
+            "partCode": "8X12LATH",
+            "partColor": "GZ",
+            "description": "1/4-12x1/2 TEK",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 6750,
+            "totalLengthFeet": 703.125,
+            "totalWeight": 108,
+            "totalCost": 238.95,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54960",
+            "partCode": "BN58134",
+            "partColor": null,
+            "description": "Bolts",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 112,
+            "totalLengthFeet": 16.333333333333336,
+            "totalWeight": 30.6,
+            "totalCost": 168,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54961",
+            "partCode": "1FAST",
+            "partColor": "PL",
+            "description": "1/4-14x1 Driller",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 500,
+            "totalLengthFeet": 41.666666666666664,
+            "totalWeight": 8,
+            "totalCost": 46.6,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54962",
+            "partCode": "78LAP",
+            "partColor": "SO",
+            "description": "M/M SCREW #12",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 5250,
+            "totalLengthFeet": 382.8125,
+            "totalWeight": 84,
+            "totalCost": 290.85,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54963",
+            "partCode": "114MM",
+            "partColor": "CB",
+            "description": "M/M SCREW #12",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 2000,
+            "totalLengthFeet": 208.33333333333334,
+            "totalWeight": 32,
+            "totalCost": 114.4,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54964",
+            "partCode": "1EFAST",
+            "partColor": "SO",
+            "description": "1/4-14x1.25 LL D",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 2250,
+            "totalLengthFeet": 234.375,
+            "totalWeight": 36,
+            "totalCost": 384.98,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54965",
+            "partCode": "AB114",
+            "partColor": null,
+            "description": "Anchor Bolt",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 24,
+            "totalLengthFeet": 48,
+            "totalWeight": 96,
+            "totalCost": 0,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54966",
+            "partCode": "AB750",
+            "partColor": null,
+            "description": "Anchor Bolt",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 84,
+            "totalLengthFeet": 105,
+            "totalWeight": 210,
+            "totalCost": 2546.88,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54967",
+            "partCode": "BN58112",
+            "partColor": null,
+            "description": "Bolts",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 12,
+            "totalLengthFeet": 1.5,
+            "totalWeight": 6.2,
+            "totalCost": 16.8,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54968",
+            "partCode": "BN12100M",
+            "partColor": null,
+            "description": "Bolts",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 1550,
+            "totalLengthFeet": 129.16666666666666,
+            "totalWeight": 187.6,
+            "totalCost": 682,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54969",
+            "partCode": "BN58200",
+            "partColor": null,
+            "description": "Bolts",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 49,
+            "totalLengthFeet": 8.166666666666666,
+            "totalWeight": 14.4,
+            "totalCost": 75.95,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5496a",
+            "partCode": "BN78234",
+            "partColor": null,
+            "description": "Bolts",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 73,
+            "totalLengthFeet": 16.729166666666664,
+            "totalWeight": 49.6,
+            "totalCost": 310.25,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5496b",
+            "partCode": "BN12114M",
+            "partColor": null,
+            "description": "Bolts",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 100,
+            "totalLengthFeet": 10.416666666666668,
+            "totalWeight": 13.1,
+            "totalCost": 47,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5496c",
+            "partCode": "FW12000",
+            "partColor": null,
+            "description": "Washers",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 75,
+            "totalLengthFeet": 0,
+            "totalWeight": 1.5,
+            "totalCost": 22.5,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5496d",
+            "partCode": "BN12100F",
+            "partColor": null,
+            "description": "Bolts",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 100,
+            "totalLengthFeet": 8.333333333333332,
+            "totalWeight": 12.1,
+            "totalCost": 47,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5496e",
+            "partCode": "12FAST",
+            "partColor": "SO",
+            "description": "10x1 Pancake Dri",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 250,
+            "totalLengthFeet": 20.833333333333332,
+            "totalWeight": 4,
+            "totalCost": 67.33,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5496f",
+            "partCode": "BN58114",
+            "partColor": null,
+            "description": "Bolts",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 43,
+            "totalLengthFeet": 4.479166666666667,
+            "totalWeight": 11.7,
+            "totalCost": 60.2,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54970",
+            "partCode": "78LAP",
+            "partColor": "CB",
+            "description": "M/M SCREW #12",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 1750,
+            "totalLengthFeet": 127.60416666666667,
+            "totalWeight": 28,
+            "totalCost": 96.95,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54971",
+            "partCode": "4FAST",
+            "partColor": "M",
+            "description": "1/4-14x7/8 LL La",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 500,
+            "totalLengthFeet": 36.458333333333336,
+            "totalWeight": 8,
+            "totalCost": 62.35,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54972",
+            "partCode": "POP",
+            "partColor": "SO",
+            "description": "1/8\" Pop Rivet",
+            "category": "FASTENERS",
+            "costUnit": null,
+            "totalQty": 800,
+            "totalLengthFeet": 83.33333333333334,
+            "totalWeight": 2.4,
+            "totalCost": 5597.36,
+            "buildings": [
+                1
+            ],
+            "markIds": []
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54973",
+            "partCode": "08534DU2",
+            "partColor": null,
+            "description": "Eave Strut",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 19.625,
+            "totalWeight": 76.9,
+            "totalCost": 61.5,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "E-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54974",
+            "partCode": "08534DU2",
+            "partColor": null,
+            "description": "Eave Strut",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 79.83333333333333,
+            "totalWeight": 312.9,
+            "totalCost": 250.16,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "E-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54975",
+            "partCode": "08534DU2",
+            "partColor": null,
+            "description": "Eave Strut",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 20.291666666666668,
+            "totalWeight": 79.5,
+            "totalCost": 63.59,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "E-3"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54976",
+            "partCode": "08534DU2",
+            "partColor": null,
+            "description": "Eave Strut",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 20.291666666666668,
+            "totalWeight": 79.5,
+            "totalCost": 63.59,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "E-4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54977",
+            "partCode": "08534DU2",
+            "partColor": null,
+            "description": "Eave Strut",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 19.625,
+            "totalWeight": 76.9,
+            "totalCost": 61.5,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "E-5"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54978",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 29.666666666666668,
+            "totalWeight": 77.4,
+            "totalCost": 65.77,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54979",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 20.791666666666668,
+            "totalWeight": 54.3,
+            "totalCost": 46.1,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-10"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5497a",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 89.16666666666667,
+            "totalWeight": 232.7,
+            "totalCost": 197.67,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-11"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5497b",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 21.458333333333332,
+            "totalWeight": 56,
+            "totalCost": 47.57,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-12"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5497c",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 21.458333333333332,
+            "totalWeight": 56,
+            "totalCost": 47.57,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-13"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5497d",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 20.791666666666668,
+            "totalWeight": 54.3,
+            "totalCost": 46.1,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-14"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5497e",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 61.333333333333336,
+            "totalWeight": 160.1,
+            "totalCost": 135.97,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5497f",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 93,
+            "totalWeight": 242.7,
+            "totalCost": 206.17,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-3"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54980",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 95,
+            "totalWeight": 247.9,
+            "totalCost": 210.6,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54981",
+            "partCode": "Z82514",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 34.666666666666664,
+            "totalWeight": 112,
+            "totalCost": 89.39,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-5"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54982",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 54,
+            "totalWeight": 140.9,
+            "totalCost": 119.71,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54983",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 19.333333333333332,
+            "totalWeight": 50.5,
+            "totalCost": 42.86,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-7"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54984",
+            "partCode": "Z82512",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 116,
+            "totalWeight": 539.4,
+            "totalCost": 401.43,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-8"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54985",
+            "partCode": "Z82514",
+            "partColor": null,
+            "description": "Wall Girt",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 19.333333333333332,
+            "totalWeight": 62.4,
+            "totalCost": 49.86,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "G-9"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54986",
+            "partCode": "Z82514",
+            "partColor": null,
+            "description": "Roof Purlin",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 17,
+            "totalLengthFeet": 387.45833333333337,
+            "totalWeight": 1251.5,
+            "totalCost": 999.07,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "P-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54987",
+            "partCode": "Z82512",
+            "partColor": null,
+            "description": "Roof Purlin",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24.291666666666668,
+            "totalWeight": 113,
+            "totalCost": 84.07,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "P-10"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54988",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Roof Purlin",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 32,
+            "totalLengthFeet": 777.3333333333334,
+            "totalWeight": 2028.8,
+            "totalCost": 1723.2,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "P-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54989",
+            "partCode": "Z82516",
+            "partColor": null,
+            "description": "Roof Purlin",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 32,
+            "totalLengthFeet": 777.3333333333334,
+            "totalWeight": 2028.8,
+            "totalCost": 1723.2,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "P-3"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5498a",
+            "partCode": "Z82514",
+            "partColor": null,
+            "description": "Roof Purlin",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 17,
+            "totalLengthFeet": 398.79166666666663,
+            "totalWeight": 1288.1,
+            "totalCost": 1028.29,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "P-4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5498b",
+            "partCode": "Z82514",
+            "partColor": null,
+            "description": "Roof Purlin",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 17,
+            "totalLengthFeet": 387.45833333333337,
+            "totalWeight": 1251.5,
+            "totalCost": 999.07,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "P-5"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5498c",
+            "partCode": "Z82514",
+            "partColor": null,
+            "description": "Roof Purlin",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 17,
+            "totalLengthFeet": 398.79166666666663,
+            "totalWeight": 1288.1,
+            "totalCost": 1028.29,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "P-6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5498d",
+            "partCode": "Z82512",
+            "partColor": null,
+            "description": "Roof Purlin",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24.291666666666668,
+            "totalWeight": 113,
+            "totalCost": 84.07,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "P-7"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5498e",
+            "partCode": "Z82514",
+            "partColor": null,
+            "description": "Roof Purlin",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24.291666666666668,
+            "totalWeight": 78.5,
+            "totalCost": 62.64,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "P-8"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5498f",
+            "partCode": "Z82514",
+            "partColor": null,
+            "description": "Roof Purlin",
+            "category": "PURLINS_AND_GIRTS",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24.291666666666668,
+            "totalWeight": 78.5,
+            "totalCost": 62.64,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "P-9"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54990",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 21.479166666666668,
+            "totalWeight": 233.2,
+            "totalCost": 511.78,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54991",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 21.479166666666668,
+            "totalWeight": 233.2,
+            "totalCost": 511.78,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-10"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54992",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13.739583333333334,
+            "totalWeight": 147,
+            "totalCost": 256.5,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-11"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54993",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 16.104166666666668,
+            "totalWeight": 172.8,
+            "totalCost": 340.1,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-12"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54994",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 38.875,
+            "totalWeight": 412.2,
+            "totalCost": 680.2,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-13"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54995",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 22.770833333333332,
+            "totalWeight": 235.2,
+            "totalCost": 412.91,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-14"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54996",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 22.770833333333332,
+            "totalWeight": 235.2,
+            "totalCost": 412.91,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-15"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54997",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 16.104166666666668,
+            "totalWeight": 172.8,
+            "totalCost": 340.1,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-16"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54998",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13.739583333333334,
+            "totalWeight": 147,
+            "totalCost": 256.5,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-17"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54999",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13.322916666666666,
+            "totalWeight": 142.9,
+            "totalCost": 256.5,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5499a",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 15.989583333333334,
+            "totalWeight": 167.4,
+            "totalCost": 332.91,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-3"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5499b",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 19.296875,
+            "totalWeight": 202.6,
+            "totalCost": 336.5,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5499c",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 43.979166666666664,
+            "totalWeight": 471.8,
+            "totalCost": 854.58,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-5"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5499d",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24.385416666666668,
+            "totalWeight": 259.9,
+            "totalCost": 427.29,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5499e",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 19.296875,
+            "totalWeight": 202.6,
+            "totalCost": 336.5,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-7"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec5499f",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 15.989583333333334,
+            "totalWeight": 167.4,
+            "totalCost": 332.91,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-8"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549a0",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13.322916666666666,
+            "totalWeight": 142.9,
+            "totalCost": 256.5,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "EC-9"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549a1",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Rafter",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 74.08333333333333,
+            "totalWeight": 799.6,
+            "totalCost": 1375.72,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ER-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549a2",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Rafter",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 56.697916666666664,
+            "totalWeight": 632,
+            "totalCost": 1068.22,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ER-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549a3",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Rafter",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 20.760416666666668,
+            "totalWeight": 235.6,
+            "totalCost": 447.07,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ER-3"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549a4",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Rafter",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 20.760416666666668,
+            "totalWeight": 238.7,
+            "totalCost": 452.16,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ER-4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549a5",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Rafter",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 75.4375,
+            "totalWeight": 813.2,
+            "totalCost": 1375.72,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ER-5"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549a6",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Rafter",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 65.36458333333333,
+            "totalWeight": 723,
+            "totalCost": 1235.26,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ER-6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549a7",
+            "partCode": "W8X10",
+            "partColor": null,
+            "description": "EW Rafter",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 31.5,
+            "totalWeight": 366.6,
+            "totalCost": 727.08,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ER-7"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549a8",
+            "partCode": null,
+            "partColor": null,
+            "description": "RF Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 45.666666666666664,
+            "totalWeight": 3664,
+            "totalCost": 6154.76,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "RF1-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549a9",
+            "partCode": null,
+            "partColor": null,
+            "description": "RF Rafter",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 248.46875,
+            "totalWeight": 13231.8,
+            "totalCost": 22217.64,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "RF1-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549aa",
+            "partCode": null,
+            "partColor": null,
+            "description": "RF Rafter",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 240.46875,
+            "totalWeight": 7720.2,
+            "totalCost": 12958.86,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "RF1-3"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ab",
+            "partCode": null,
+            "partColor": null,
+            "description": "RF Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 22.833333333333332,
+            "totalWeight": 1826.8,
+            "totalCost": 3068.44,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "RF1-4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ac",
+            "partCode": "W12X26",
+            "partColor": null,
+            "description": "Wind Column",
+            "category": "FRAMES",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 21.666666666666668,
+            "totalWeight": 639.2,
+            "totalCost": 1384.5,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "WF-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ad",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 25.333333333333332,
+            "totalWeight": 67,
+            "totalCost": 81.08,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ae",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 17.166666666666668,
+            "totalWeight": 45.4,
+            "totalCost": 54.95,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-10"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549af",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 17.666666666666668,
+            "totalWeight": 46.7,
+            "totalCost": 56.55,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-11"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549b0",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 21.166666666666668,
+            "totalWeight": 55.9,
+            "totalCost": 67.75,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-12"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549b1",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 21.666666666666668,
+            "totalWeight": 57.3,
+            "totalCost": 69.35,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-13"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549b2",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 22.166666666666668,
+            "totalWeight": 58.6,
+            "totalCost": 70.95,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-14"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549b3",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 22.666666666666668,
+            "totalWeight": 59.9,
+            "totalCost": 72.55,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-15"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549b4",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 23.166666666666668,
+            "totalWeight": 61.2,
+            "totalCost": 74.15,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-16"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549b5",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 23.666666666666668,
+            "totalWeight": 62.6,
+            "totalCost": 75.75,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-17"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549b6",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24.166666666666668,
+            "totalWeight": 63.9,
+            "totalCost": 77.35,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-18"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549b7",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24.666666666666668,
+            "totalWeight": 65.2,
+            "totalCost": 78.95,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-19"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549b8",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13.166666666666666,
+            "totalWeight": 34.8,
+            "totalCost": 42.14,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549b9",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 25.166666666666668,
+            "totalWeight": 66.5,
+            "totalCost": 80.55,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-20"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ba",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 25.666666666666668,
+            "totalWeight": 67.8,
+            "totalCost": 82.15,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-21"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549bb",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 26.166666666666668,
+            "totalWeight": 69.2,
+            "totalCost": 83.75,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-22"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549bc",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 26.333333333333332,
+            "totalWeight": 69.6,
+            "totalCost": 84.28,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-23"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549bd",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 26,
+            "totalWeight": 68.7,
+            "totalCost": 83.22,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-24"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549be",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 25.5,
+            "totalWeight": 67.4,
+            "totalCost": 81.62,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-25"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549bf",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 25,
+            "totalWeight": 66.1,
+            "totalCost": 80.01,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-26"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549c0",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24.5,
+            "totalWeight": 64.8,
+            "totalCost": 78.41,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-27"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549c1",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24,
+            "totalWeight": 63.4,
+            "totalCost": 76.81,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-28"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549c2",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 23.5,
+            "totalWeight": 62.1,
+            "totalCost": 75.21,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-29"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549c3",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13.666666666666666,
+            "totalWeight": 36.1,
+            "totalCost": 43.74,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-3"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549c4",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 23,
+            "totalWeight": 60.8,
+            "totalCost": 73.61,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-30"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549c5",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 22.5,
+            "totalWeight": 59.5,
+            "totalCost": 72.01,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-31"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549c6",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 22,
+            "totalWeight": 58.1,
+            "totalCost": 70.41,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-32"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549c7",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 21.5,
+            "totalWeight": 56.8,
+            "totalCost": 68.81,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-33"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549c8",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 21,
+            "totalWeight": 55.5,
+            "totalCost": 67.21,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-34"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549c9",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 18,
+            "totalWeight": 47.6,
+            "totalCost": 57.61,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-35"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ca",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 17.5,
+            "totalWeight": 46.3,
+            "totalCost": 56.01,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-36"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549cb",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 17,
+            "totalWeight": 44.9,
+            "totalCost": 54.41,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-37"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549cc",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 16.5,
+            "totalWeight": 43.6,
+            "totalCost": 52.81,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-38"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549cd",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 16,
+            "totalWeight": 42.3,
+            "totalCost": 51.21,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-39"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ce",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 14.166666666666666,
+            "totalWeight": 37.4,
+            "totalCost": 45.34,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549cf",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 15.5,
+            "totalWeight": 41,
+            "totalCost": 49.61,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-40"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549d0",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 15,
+            "totalWeight": 39.6,
+            "totalCost": 48.01,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-41"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549d1",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 14.5,
+            "totalWeight": 38.3,
+            "totalCost": 46.41,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-42"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549d2",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 14,
+            "totalWeight": 37,
+            "totalCost": 44.81,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-43"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549d3",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13.5,
+            "totalWeight": 35.7,
+            "totalCost": 43.21,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-44"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549d4",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13,
+            "totalWeight": 34.4,
+            "totalCost": 41.61,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-45"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549d5",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 14.666666666666666,
+            "totalWeight": 38.8,
+            "totalCost": 46.94,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-5"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549d6",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 15.166666666666666,
+            "totalWeight": 40.1,
+            "totalCost": 48.54,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549d7",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 15.666666666666666,
+            "totalWeight": 41.4,
+            "totalCost": 50.14,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-7"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549d8",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 16.166666666666668,
+            "totalWeight": 42.7,
+            "totalCost": 51.74,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-8"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549d9",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "L_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 16.666666666666668,
+            "totalWeight": 44.1,
+            "totalCost": 53.34,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESL-9"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549da",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 2,
+            "totalLengthFeet": 25.333333333333332,
+            "totalWeight": 67,
+            "totalCost": 81.08,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549db",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 17.166666666666668,
+            "totalWeight": 45.4,
+            "totalCost": 54.95,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-10"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549dc",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 17.666666666666668,
+            "totalWeight": 46.7,
+            "totalCost": 56.55,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-11"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549dd",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 18.166666666666668,
+            "totalWeight": 48,
+            "totalCost": 58.15,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-12"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549de",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 18.666666666666668,
+            "totalWeight": 49.3,
+            "totalCost": 59.75,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-13"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549df",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 19.166666666666668,
+            "totalWeight": 50.7,
+            "totalCost": 61.35,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-14"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549e0",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 19.666666666666668,
+            "totalWeight": 52,
+            "totalCost": 62.95,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-15"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549e1",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 20.166666666666668,
+            "totalWeight": 53.3,
+            "totalCost": 64.55,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-16"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549e2",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 20.666666666666668,
+            "totalWeight": 54.6,
+            "totalCost": 66.15,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-17"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549e3",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 21.166666666666668,
+            "totalWeight": 55.9,
+            "totalCost": 67.75,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-18"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549e4",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 21.666666666666668,
+            "totalWeight": 57.3,
+            "totalCost": 69.35,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-19"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549e5",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13.166666666666666,
+            "totalWeight": 34.8,
+            "totalCost": 42.14,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549e6",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 22.166666666666668,
+            "totalWeight": 58.6,
+            "totalCost": 70.95,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-20"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549e7",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 22.666666666666668,
+            "totalWeight": 59.9,
+            "totalCost": 72.55,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-21"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549e8",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 23.166666666666668,
+            "totalWeight": 61.2,
+            "totalCost": 74.15,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-22"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549e9",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 23.666666666666668,
+            "totalWeight": 62.6,
+            "totalCost": 75.75,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-23"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ea",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24.166666666666668,
+            "totalWeight": 63.9,
+            "totalCost": 77.35,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-24"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549eb",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24.666666666666668,
+            "totalWeight": 65.2,
+            "totalCost": 78.95,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-25"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ec",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24.5,
+            "totalWeight": 64.8,
+            "totalCost": 78.41,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-26"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ed",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 24,
+            "totalWeight": 63.4,
+            "totalCost": 76.81,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-27"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ee",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 23.5,
+            "totalWeight": 62.1,
+            "totalCost": 75.21,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-28"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ef",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 23,
+            "totalWeight": 60.8,
+            "totalCost": 73.61,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-29"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549f0",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13.666666666666666,
+            "totalWeight": 36.1,
+            "totalCost": 43.74,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-3"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549f1",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 22.5,
+            "totalWeight": 59.5,
+            "totalCost": 72.01,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-30"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549f2",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 22,
+            "totalWeight": 58.1,
+            "totalCost": 70.41,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-31"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549f3",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 21.5,
+            "totalWeight": 56.8,
+            "totalCost": 68.81,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-32"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549f4",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 21,
+            "totalWeight": 55.5,
+            "totalCost": 67.21,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-33"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549f5",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 20.5,
+            "totalWeight": 54.2,
+            "totalCost": 65.61,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-34"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549f6",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 20,
+            "totalWeight": 52.9,
+            "totalCost": 64.01,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-35"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549f7",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 19.5,
+            "totalWeight": 51.5,
+            "totalCost": 62.41,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-36"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549f8",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 19,
+            "totalWeight": 50.2,
+            "totalCost": 60.81,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-37"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549f9",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 18.5,
+            "totalWeight": 48.9,
+            "totalCost": 59.21,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-38"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549fa",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 18,
+            "totalWeight": 47.6,
+            "totalCost": 57.61,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-39"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549fb",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 14.166666666666666,
+            "totalWeight": 37.4,
+            "totalCost": 45.34,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549fc",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 17.5,
+            "totalWeight": 46.3,
+            "totalCost": 56.01,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-40"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549fd",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 17,
+            "totalWeight": 44.9,
+            "totalCost": 54.41,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-41"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549fe",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 16.5,
+            "totalWeight": 43.6,
+            "totalCost": 52.81,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-42"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec549ff",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 16,
+            "totalWeight": 42.3,
+            "totalCost": 51.21,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-43"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a00",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 15.5,
+            "totalWeight": 41,
+            "totalCost": 49.61,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-44"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a01",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 15,
+            "totalWeight": 39.6,
+            "totalCost": 48.01,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-45"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a02",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 14.5,
+            "totalWeight": 38.3,
+            "totalCost": 46.41,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-46"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a03",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 14,
+            "totalWeight": 37,
+            "totalCost": 44.81,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-47"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a04",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13.5,
+            "totalWeight": 35.7,
+            "totalCost": 43.21,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-48"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a05",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 13,
+            "totalWeight": 34.4,
+            "totalCost": 41.61,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-49"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a06",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 14.666666666666666,
+            "totalWeight": 38.8,
+            "totalCost": 46.94,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-5"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a07",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 15.166666666666666,
+            "totalWeight": 40.1,
+            "totalCost": 48.54,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a08",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 15.666666666666666,
+            "totalWeight": 41.4,
+            "totalCost": 50.14,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-7"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a09",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 16.166666666666668,
+            "totalWeight": 42.7,
+            "totalCost": 51.74,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-8"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a0a",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "R_EW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 1,
+            "totalLengthFeet": 16.666666666666668,
+            "totalWeight": 44.1,
+            "totalCost": 53.34,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "ESR-9"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a0b",
+            "partCode": "CL244",
+            "partColor": "SO",
+            "description": "Roof Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 80,
+            "totalLengthFeet": 3673.333333333333,
+            "totalWeight": 9036.4,
+            "totalCost": 8588.26,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "RS-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a0c",
+            "partCode": "CL244",
+            "partColor": "SO",
+            "description": "Roof Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 80,
+            "totalLengthFeet": 3223.333333333333,
+            "totalWeight": 7929.4,
+            "totalCost": 7536.16,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "RS-2"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a0d",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "B_SW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 27,
+            "totalLengthFeet": 324,
+            "totalWeight": 856.3,
+            "totalCost": 1036.93,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "SSB-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a0e",
+            "partCode": "RLOC26",
+            "partColor": "CB",
+            "description": "F_SW Sheet",
+            "category": "ROOF_AND_WALL_SHEETING",
+            "costUnit": null,
+            "totalQty": 27,
+            "totalLengthFeet": 324,
+            "totalWeight": 856.3,
+            "totalCost": 1036.93,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "SSF-1"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a0f",
+            "partCode": "CL246",
+            "partColor": "M",
+            "description": "Gutter Strap",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 80,
+            "totalLengthFeet": 66.66666666666667,
+            "totalWeight": 24,
+            "totalCost": 331.5,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "CL246"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a10",
+            "partCode": "DK6",
+            "partColor": "SO",
+            "description": "Downspout(w/KO",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 10,
+            "totalLengthFeet": 121.66666666666666,
+            "totalWeight": 122.6,
+            "totalCost": 353.35,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "DK6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a11",
+            "partCode": "DSS6",
+            "partColor": "SO",
+            "description": "Downspout Stra",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 30,
+            "totalLengthFeet": 10,
+            "totalWeight": 30,
+            "totalCost": 112.67,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "DSS6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a12",
+            "partCode": "HE6",
+            "partColor": "SO",
+            "description": "Head Trim",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 6,
+            "totalLengthFeet": 37.5,
+            "totalWeight": 14.2,
+            "totalCost": 39.14,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "HE6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a13",
+            "partCode": "HE6102",
+            "partColor": "SO",
+            "description": "Head Trim",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 40.666666666666664,
+            "totalWeight": 15.4,
+            "totalCost": 39.9,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "HE6102"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a14",
+            "partCode": "JA6",
+            "partColor": "SO",
+            "description": "Jamb Trim",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 28.666666666666668,
+            "totalWeight": 10.8,
+            "totalCost": 29.92,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "JA6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a15",
+            "partCode": "JA6102",
+            "partColor": "SO",
+            "description": "Jamb Trim",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 12,
+            "totalLengthFeet": 122,
+            "totalWeight": 46.1,
+            "totalCost": 119.7,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "JA6102"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a16",
+            "partCode": "OA678610",
+            "partColor": "CB",
+            "description": "Outside Angle",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 10,
+            "totalLengthFeet": 101.66666666666666,
+            "totalWeight": 45,
+            "totalCost": 136.61,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "OA6786"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a17",
+            "partCode": "OCB6",
+            "partColor": "SO",
+            "description": "Outside Corner",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 3.3333333333333335,
+            "totalWeight": 4,
+            "totalCost": 106.04,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "OCB6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a18",
+            "partCode": "OU6",
+            "partColor": "SO",
+            "description": "Outside Corner",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 48.666666666666664,
+            "totalWeight": 40.6,
+            "totalCost": 117.05,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "OU6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a19",
+            "partCode": "PBOXF6",
+            "partColor": "SO",
+            "description": "Peak Box",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 3,
+            "totalLengthFeet": 3,
+            "totalWeight": 3.9,
+            "totalCost": 71.41,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "PBOXF6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a1a",
+            "partCode": "SSGEN6",
+            "partColor": "SO",
+            "description": "Sculp.Gutr W\\E",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 4,
+            "totalLengthFeet": 0.16666666666666666,
+            "totalWeight": 4,
+            "totalCost": 33.14,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "SSGEN6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a1b",
+            "partCode": "SSGU-46",
+            "partColor": "SO",
+            "description": "SSeam Gutter",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 18,
+            "totalLengthFeet": 183,
+            "totalWeight": 319.1,
+            "totalCost": 918.7,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "SSGU-4"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a1c",
+            "partCode": "SSPC6102",
+            "partColor": "SO",
+            "description": "Box Panel Cap",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 16,
+            "totalLengthFeet": 162.66666666666666,
+            "totalWeight": 96,
+            "totalCost": 274.01,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "SSPC61"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a1d",
+            "partCode": "SSRA6102",
+            "partColor": "SO",
+            "description": "Sculpt Rake Tr",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 46,
+            "totalLengthFeet": 467.66666666666663,
+            "totalWeight": 653.2,
+            "totalCost": 1784.05,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "SSRA61"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a1e",
+            "partCode": "SSRCP76",
+            "partColor": "SO",
+            "description": "Floating Ridge",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 8,
+            "totalLengthFeet": 81.33333333333333,
+            "totalWeight": 129.4,
+            "totalCost": 402.96,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "SSRCP7"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a1f",
+            "partCode": "SSRE6",
+            "partColor": "SO",
+            "description": "Sculp Rake End",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 10,
+            "totalLengthFeet": 10,
+            "totalWeight": 13.1,
+            "totalCost": 240.74,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "SSRE6"
+            ]
+        },
+        {
+            "_id": "6a33e559e24f0ff44ec54a20",
+            "partCode": "SSRS6102",
+            "partColor": "SO",
+            "description": "Rake Slide",
+            "category": "TRIM",
+            "costUnit": null,
+            "totalQty": 46,
+            "totalLengthFeet": 467.66666666666663,
+            "totalWeight": 92,
+            "totalCost": 278.04,
+            "buildings": [
+                1
+            ],
+            "markIds": [
+                "SSRS61"
+            ]
+        }
+    ]
+}
